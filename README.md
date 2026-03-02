@@ -21,7 +21,7 @@
 
 ---
 
-Naming things is hard. This sheet attempts to make it easier. Branch 2 Change 2
+Naming things is hard. This sheet attempts to make it easier. Branch 2 Change 3
 
 Although these suggestions can be applied to any programming language, I will use JavaScript to illustrate them in practice.
 
